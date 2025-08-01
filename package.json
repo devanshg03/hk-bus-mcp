@@ -1,7 +1,10 @@
 {
+  "name": "hk-bus-eta-mcp-wrapper",
+  "version": "1.0.0",
+  "description": "MCP API wrapper for Hong Kong bus ETA data from data.gov.hk",
   "type": "module",
   "bin": {
-    "weather": "./dist/index.js"
+    "hk-bus-eta": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc && chmod 755 dist/index.js",
